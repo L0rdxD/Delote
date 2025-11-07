@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300&display=swap');
+.main-fon {
+  background: black;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+.nav-link {
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 130%;
+color: #FFFFFF; 
+}
+
+.nav-link:hover {
+color: #CDAA7D; 
+text-decoration: underline;
+}
+
+.nav-link1 {
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 130%;
+color: #FFFFFF; 
+}
+
+.img-loto{
+margin-top: 10px;
+}
+
+.p-header{
+font-family: 'Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 72px;
+line-height: 120%;
+text-align: center;
+color: #FFFFFF;
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 767.98px) {
+  .p-header {
+    font-size: 36px;
+    line-height: 110%;
+    padding: 0 20px;
+  }
+  
+  .carousel-caption {
+    right: 5%;
+    left: 5%;
+    bottom: 20% !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .p-header {
+    font-size: 28px;
+    line-height: 105%;
+    padding: 0 15px;
+  }
+}
+
+.carousel-caption {
+  position: absolute;
+  right: 15%;
+  bottom: 30% !important;
+  left: 15%;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  color: #fff;
+  text-align: center;
+}
+
+.navbar-toggler-icon {
+  background-image: none !important;
+  width: 1.5em;
+  height: 1.5em;
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  display: block;
+}
+
+/* Иконка для левого меню - только на мобильных */
+@media (max-width: 991.98px) {
+  .navbar-toggler-icon {
+    display: block !important;
+  }
+}
+
+/* Иконка для правого меню - всегда видима */
+.navbar .navbar-toggler[data-bs-target="#offcanvasNavbar"] .navbar-toggler-icon {
+  display: block !important;
+}
+
+/* Создаем белую иконку бургерного меню с помощью CSS */
+.navbar-toggler-icon::before {
+  content: '';
+  position: absolute;
+  top: 0.25em;
+  left: 0;
+  width: 100%;
+  height: 0.125em;
+  background-color: white;
+  box-shadow: 
+    0 0.375em 0 0 white,
+    0 0.75em 0 0 white;
+  transition: all 0.3s ease;
+}
+
+/* Hover эффект для иконки */
+.navbar-toggler:hover .navbar-toggler-icon::before {
+  background-color: #CDAA7D;
+  box-shadow: 
+    0 0.375em 0 0 #CDAA7D,
+    0 0.75em 0 0 #CDAA7D;
+}
+
+.navbar-toggler {
+  border: none !important;
+  background-color: transparent;
+  color: white;
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Левое бургерное меню - только на мобильных устройствах */
+.navbar-toggler {
+  display: none !important; /* Скрыто по умолчанию */
+}
+
+/* Показываем левое бургерное меню только на мобильных */
+@media (max-width: 991.98px) {
+  .navbar-toggler {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Правое бургерное меню (offcanvas) - всегда видимо */
+.navbar .navbar-toggler[data-bs-target="#offcanvasNavbar"] {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.navbar-toggler:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.navbar-toggler:active {
+  border: none !important;
+}
+
+.navbar-toggler:focus {
+  border: none !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+.offcanvas {
+   background-color: #111111 !important;
+}
+
+/* Стили для бургерного меню в offcanvas */
+.offcanvas .navbar-toggler {
+  background-color: transparent;
+  color: white;
+  border: none;
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Иконка для offcanvas бургерного меню - всегда видима */
+.offcanvas .navbar-toggler-icon {
+  background-image: none !important;
+  width: 1.5em;
+  height: 1.5em;
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  display: block !important;
+}
+
+.offcanvas .navbar-toggler-icon::before {
+  content: '';
+  position: absolute;
+  top: 0.25em;
+  left: 0;
+  width: 100%;
+  height: 0.125em;
+  background-color: white;
+  box-shadow: 
+    0 0.375em 0 0 white,
+    0 0.75em 0 0 white;
+  transition: all 0.3s ease;
+}
+
+.offcanvas .navbar-toggler:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.offcanvas .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+.border-dark {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-dark-rgb),var(--bs-border-opacity))!important;
+}
+.border-bottom {
+border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color)!important;
+width: 90%;
+padding-bottom: 2%;
+}
+
+.pt-10{
+margin-top: 10rem;
+}
+
+.p1{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 27px;
+line-height: 130%;
+text-align: center;
+color: #FFFFFF;
+}
+
+.card-title{
+font-family: 'Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 120%;
+color: #FFFFFF;
+}
+.card{
+background-color: black;
+
+}
+
+.card-img {
+  box-shadow: 10px -17px 0px black, 11px -15px 0px #CDAA7D, 9px -18px 0px #CDAA7D, 11px -18px 0px #CDAA7D;
+  border-radius: 0px;
+}
+
+.h5-work{
+  font-family: 'Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 48px;
+line-height: 120%;
+text-align: center;
+color: #FFFFFF;
+}
+
+.border-bottom1 {
+border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color)!important;
+width: 90%;
+padding-bottom: 6%;
+}
+
+.p-footer1{
+font-family: 'Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 120%;
+color: #FFFFFF;
+  }
+
+  .p-footer2{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 130%;
+color: #FFFFFF;
+}
+
+
+.p-footer3{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 140%;
+text-align: center;
+color: gray;
+}
+
+.p-nav{
+  word-wrap: break-word;
+  max-width: 75%;
+}
+
+.p-card{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 130%;
+color: #FFFFFF;
+}
+
+.p-price1{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 700;
+font-size: 27px;
+line-height: 130%;
+color: #FFFFFF;
+border-color: rgb(108, 108, 108);
+border-width: 0px 0px 2px 0px;
+line-height: 2.5rem ;
+}
+
+.p-price2{
+font-family: 'Cormorant Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 130%;
+color: #FFFFFF;
+
+}
+
+.hr-price {
+  height: 3px;
+  background: #FFFFFF;
+}
+
+.hr-price1 {
+  height: 3px;
+  margin-top: 55px;
+  margin-left: -24px;
+  background: #FFFFFF;
+  width: 110%;
+}
+.mt-xl-9{
+margin-top: 9rem;
+}
+
+@media (max-width: 767.98px) { 
+  .pt-10{
+margin-top: 1rem;}
+}
